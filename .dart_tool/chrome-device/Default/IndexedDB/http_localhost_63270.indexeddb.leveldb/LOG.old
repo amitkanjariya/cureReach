@@ -1,0 +1,26 @@
+2025/04/05-09:49:10.080 6ce8 Reusing MANIFEST C:\Users\saumy\AppData\Local\Temp\flutter_tools.800bf2b\flutter_tools_chrome_device.8f319be4\Default\IndexedDB\http_localhost_63270.indexeddb.leveldb/MANIFEST-000001
+2025/04/05-09:49:10.080 6ce8 Recovering log #4
+2025/04/05-09:49:10.081 6ce8 Reusing old log C:\Users\saumy\AppData\Local\Temp\flutter_tools.800bf2b\flutter_tools_chrome_device.8f319be4\Default\IndexedDB\http_localhost_63270.indexeddb.leveldb/000004.log 
+2025/04/05-09:49:10.086 72c Level-0 table #8: started
+2025/04/05-09:49:10.089 72c Level-0 table #8: 1987 bytes OK
+2025/04/05-09:49:10.091 72c Delete type=0 #4
+2025/04/05-09:49:10.092 72c Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/04/05-10:02:54.544 6ce8 Level-0 table #10: started
+2025/04/05-10:02:54.546 6ce8 Level-0 table #10: 371 bytes OK
+2025/04/05-10:02:54.548 6ce8 Delete type=0 #7
+2025/04/05-10:02:54.548 3a70 Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x02\x01\x02\x01\x05\x00_\x00_\x00s\x00a\x00k' @ 151 : 1
+2025/04/05-10:02:54.548 3a70 Compacting 1@0 + 1@1 files
+2025/04/05-10:02:54.551 3a70 Generated table #11@0: 47 keys, 1354 bytes
+2025/04/05-10:02:54.551 3a70 Compacted 1@0 + 1@1 files => 1354 bytes
+2025/04/05-10:02:54.553 3a70 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/04/05-10:02:54.554 3a70 Delete type=2 #8
+2025/04/05-10:02:54.554 3a70 Delete type=2 #10
+2025/04/05-10:02:54.554 6ce8 Manual compaction at level-0 from '\x00\x02\x01\x02\x01\x05\x00_\x00_\x00s\x00a\x00k' @ 151 : 1 .. (end); will stop at (end)
+2025/04/05-10:02:54.554 6ce8 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x01\x02\x017\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x006\x008\x009\x006\x002\x005\x001\x003\x007\x008\x006\x009\x00:\x00a\x00n\x00d\x00r\x00o\x00i\x00d\x00:\x007\x007\x000\x004\x002\x003\x003\x00c\x00d\x008\x00a\x000\x00b\x001\x007\x00d\x006\x004\x00d\x00f\x008\x004' @ 122 : 1
+2025/04/05-10:02:54.554 6ce8 Compacting 1@1 + 1@2 files
+2025/04/05-10:02:54.556 6ce8 Generated table #12@1: 33 keys, 1211 bytes
+2025/04/05-10:02:54.556 6ce8 Compacted 1@1 + 1@2 files => 1211 bytes
+2025/04/05-10:02:54.558 6ce8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/04/05-10:02:54.558 6ce8 Delete type=2 #5
+2025/04/05-10:02:54.558 6ce8 Delete type=2 #11
+2025/04/05-10:02:54.559 6ce8 Manual compaction at level-1 from '\x00\x03\x01\x02\x017\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x006\x008\x009\x006\x002\x005\x001\x003\x007\x008\x006\x009\x00:\x00a\x00n\x00d\x00r\x00o\x00i\x00d\x00:\x007\x007\x000\x004\x002\x003\x003\x00c\x00d\x008\x00a\x000\x00b\x001\x007\x00d\x006\x004\x00d\x00f\x008\x004' @ 122 : 1 .. (end); will stop at (end)
